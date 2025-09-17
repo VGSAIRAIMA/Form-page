@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMS</title>
+    <link rel="icon" href="images/SAV.LOGO.jpeg">
+    <style>
+        body{
+            border: 8px solid rgb(6, 37, 77);
+            padding: 20px;
+        }
+        h1{
+            border:3px double rgb(33, 20, 3);
+            color: black;
+            padding: 10px;
+            background-color: rgb(174, 220, 223);
+            font-style: italic;
+            
+        }
+        img{
+            display:block;
+            margin:auto;
+            width: 500px;
+        }
+        input{
+            border: 2px solid black;
+            padding: 10px;
+            width:25%;
+            border: 3px solid rgb(1, 14, 28)
+
+        }
+        textarea{
+            border:2px solid black;
+            padding: 10px;
+            display:inline-block;
+            margin-right: 5px;
+            vertical-align: top;
+        }
+        label{
+            font-family: Georgia, 'Times New Roman', Times, serif ;
+            font-size:larger;
+        }
+        input{
+            display: inline-block;       
+            vertical-align: top;         
+            width: 30%;    
+        }
+          
+        
+
+    </style>
+</head>
+<body bgcolor="lavender">
+    <header>
+        <img src="images/saveethalogo.png" alt="image not found">
+        <center>
+        <h1>Registration form</h1></center>
+    </header>
+    <body>
+        <forms enctype="multipart-form/data">
+            <div>
+            <label for="name1">First name:</label>
+            <input  type="text" placeholder="enter your first name" id="name1" name="username" required>
+            </div><br>
+
+            <div>
+                <label for="name2">last name:</label>
+                <input type ="text" placeholder="enter your last name" id="name2" name="username2">
+            </div>
+            <br>
+            <label>Address:</label>
+                <textarea>
+                    Enter your address
+                </textarea>
+            <br>
+            <br>
+
+            <div>
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password" placeholder="enter your password" required>
+            </div><br>
+
+            <div>
+                <label for="email">Email address</label>
+                <input type="email" paceholder="enter your email address" id="email" name="email" unique="True" reuired>
+
+            </div><br>
+            
+            <div>
+                <label for="no">Phone number</label>
+                <input type="number" placeholder="enter your phone no"  name="userno" id="no">
+            </div><br>
+
+            <div>
+                <label for="dob">Enter your date of birth</label>
+                <input type="date" placeholder="enter your dob" name="userdob" id="dob">
+            </div>
+            <br>
+
+            <div>
+                <label>Select your gender</label><br>
+
+                    <input type="radio" name="usergender" value="male">Male<br>
+               
+                    <input type="radio" name="usergender" value="female">Female
+            </div>
+            <br>
+            <div>
+            <label>Select your hobbies</label><br>
+            <input type="checkbox" name="userhobbies" value="sports">SPORTS
+            <input type="checkbox" name="userhobbies" value="music">MUSIC
+            <input type="checkbox" name="userhobbies" value="dance">DANCE 
+            <input type="checkbox" name="userhobbies" value="painting">PAINTING
+            <br>
+
+            <label>Others:</label>
+            <input type="text" placeholder="type your hobbies" name="userhobbies">
+            </div><br>
+
+            <div>
+                <label>Select your department</label>
+                <select>
+                    <option value="cse">CSE</option>
+                    <option value="ai&ml">AI&ML</option>
+                    <option value="ai&ds">AI&DS</option>
+                    <option value="eee">EEE</option>
+                    <option value="ece">ECE</option>
+                    <option value="civil">CIVIL</option>
+                    <option value="mechanic">MECHANIC</option>
+                </select>
+            </div><br>
+            <label>Languages known:</label>
+            <div>
+                <select multiple>
+                <option value="tamil">Tamil</option>
+                <option value="english">English</option>
+                <option value="hindi">Hindi</option>
+                <option value="others">others</option>
+                </select></div>
+            <br>
+            <br>
+
+            <div>
+                <label>Upload your photo</label>
+                <input type="file" placeholder="choose your file" name="userfiles">
+            </div><br>
+
+            <div>
+                <label for="color">Pick your favorite color</label>
+                <input type="color" placeholder="your choice" name="usercolor" id="color">
+            </div><br>
+
+            <div>
+                <input class="accept" type="checkbox" value="accept"required>Accept all terms and conditions
+            </div><br>
+
+            <div>
+                <label>click here to submit</label>
+                <button type="submit">SUBMIT</button>
+            </div>
+
+        </forms>
+    </body>
+   
+</body>
+</html>
